@@ -20,6 +20,7 @@
 | [汉化包](https://github.com/nanming2026-ui/---/releases/tag/%E6%B1%89%E5%8C%96)| 修复了部分不完全的汉化 |
 
  1.添加超远视距mod
+ 
  2.清除了部分核能mod的残留
 
  ---
