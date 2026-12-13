@@ -1,6 +1,6 @@
 # 世界——与你同行的地方
 
-**`gt-hardcore-new-1.0.0`** | Mingcarft 1.21.1 | Neoforge 21.1.268 | **291 个模组**| 内测版
+**`gt-hardcore-new-X.X.X`** | Mingcarft 1.21.1 | Neoforge 21.1.268 | **291 个模组**| 内测版
 
 | 文件 | 说明 |
 |---|---|
