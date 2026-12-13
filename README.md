@@ -13,10 +13,16 @@
 
 ## new-1.0.0：公测 ——添加了部分mod
 
-### 1.添加超远视距mod
-### 2.清除了部分核能mod的残留
+| 文件 | 说明 |
+|---|---|
+| [世界——与你同行的地方-new-1.0.0.mrpack](https://github.com/nanming2026-ui/---/releases/tag/new-1.0.0)| Modrinth 格式(推荐 Modrinth App / Prism / 美西螈启动器 导入）（pcl如果下载功能能用的也可以）|
+| [世界——与你同行的地方-new-1.0.0.zip](https://github.com/nanming2026-ui/---/releases/tag/new-1.0.0)| 同内容的普通压缩包 |
+| [汉化包](https://github.com/nanming2026-ui/---/releases/tag/%E6%B1%89%E5%8C%96)| 修复了部分不完全的汉化 |
+
+ 1.添加超远视距mod
+ 2.清除了部分核能mod的残留
  
-**`gt-hardcore-5.0.2-beta.1`** ｜ Minecraft 1.21.1 ｜ NeoForge 21.1.268 ｜ **286 个模组** ｜ 内测版
+**`世界——与你同行的地方-5.0.2-beta.1`** ｜ Minecraft 1.21.1 ｜ NeoForge 21.1.268 ｜ **286 个模组** ｜ 内测版
 
 | 文件 | 说明 |
 |---|---|
