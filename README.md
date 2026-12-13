@@ -4,8 +4,8 @@
 
 | 文件 | 说明 |
 |---|---|
-| `世界——与你同行的地方-new-0.1.0-beta.1.mrpack` | Modrinth 格式(推荐 Modrinth App / Prism / 美西螈启动器 导入）（pcl如果下载功能能用的也可以）|
-| `世界——与你同行的地方-new-0.1.0-beta.1.zip` | 同内容的普通压缩包 |
+| `世界——与你同行的地方-new-X.X.X.mrpack` | Modrinth 格式(推荐 Modrinth App / Prism / 美西螈启动器 导入）（pcl如果下载功能能用的也可以）|
+| `世界——与你同行的地方-new-X.X.X-beta.1.zip` | 同内容的普通压缩包 |
 | `汉化包` | 修复了部分不完全的汉化 |
 
 
