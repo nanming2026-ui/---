@@ -1,6 +1,7 @@
 # 世界——与你同行的地方
 
 **`gt-hardcore-new-0.1.0-beta.1`** | Mingcarft 1.21.1 | Neoforge 21.1.268 | **291 个模组**| 内测版
+
 | 文件 | 说明 |
 |---|---|
 | `世界——与你同行的地方-new-0.1.0-beta.1.mrpack` | Modrinth 格式(推荐 Modrinth App / Prism / 美西螈启动器 导入）（pcl如果下载功能能用的也可以）|
