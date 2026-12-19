@@ -1,13 +1,63 @@
 # 世界——与你同行的地方
 
-**`世界——与你同行的地方-X.X.X`** | Mingcarft 1.21.1 | Neoforge 21.1.268 | **291 个模组**| 内测版
+**`世界——与你同行的地方-new-2.0.2`** | Minecraft 1.21.1 | NeoForge 21.1.268 | **298 个模组** | 内测版
 
 | 文件 | 说明 |
 |---|---|
-| `世界——与你同行的地方-new-X.X.X.mrpack` | Modrinth 格式(推荐 Modrinth App / Prism / 美西螈启动器 导入）（pcl如果下载功能能用的也可以）|
-| `世界——与你同行的地方-new-X.X.X.zip` | 同内容的普通压缩包 |
-| `汉化包` | 修复了部分不完全的汉化 |
+| [世界——与你同行的地方-new-2.0.2.mrpack](https://github.com/nanming2026-ui/---/releases/tag/new-2.0.2) | Modrinth 格式(推荐 Modrinth App / Prism / 美西螈启动器 导入）（pcl如果下载功能能用的也可以）|
+| [世界——与你同行的地方-new-2.0.2.zip](https://github.com/nanming2026-ui/---/releases/tag/new-2.0.2) | 同内容的普通压缩包 |
+| [汉化包](https://github.com/nanming2026-ui/---/releases/tag/%E6%B1%89%E5%8C%96) | 修复了部分不完全的汉化 |
 
+**每次更新的说明都在下面，标题与文件名可点进对应 Release 下载。**
+
+---
+
+## [new-2.0.2：太空改用星系（Stellaris），Northstar 停用](https://github.com/nanming2026-ui/---/releases/tag/new-2.0.2)
+
+| 文件 | 说明 |
+|---|---|
+| [世界——与你同行的地方-new-2.0.2.mrpack](https://github.com/nanming2026-ui/---/releases/tag/new-2.0.2) | Modrinth 格式 |
+| [世界——与你同行的地方-new-2.0.2.zip](https://github.com/nanming2026-ui/---/releases/tag/new-2.0.2) | 同内容的普通压缩包 |
+| [汉化包](https://github.com/nanming2026-ui/---/releases/tag/%E6%B1%89%E5%8C%96) | 修复了部分不完全的汉化 |
+
+- 太空模组换成 **Stellaris 1.4.25 + Potentials 0.7.1**，Northstar 0.6.6 整包停用（连带它的 Mekanism 桥接 `mek_x_star` 一起停用）。
+- 我们的「小行星系」（`gt_hardcore:asteroid_belt` 维度与 6 条矿脉）改由 Stellaris 行星定义到达，归入太阳系，中文名「小行星带」。
+- 1 阶火箭（`stellaris:rocket`）两条线配方、任选其一，原配方已禁用：
+
+  | 线 | 材料 |
+  |---|---|
+  | 机械动力 | 6 黄铜锭 + 2 精密构件 |
+  | 格雷科技 | 6 钢锭 + 2 铝锭 |
+
+  （其余格不变：鼻锥 1、尾翼 4、引擎 1）
+- 模组数 298（索引 273 + 本地 25）。
+
+---
+
+## [new-2.0.1：群峦式矿脉 + 模组对账](https://github.com/nanming2026-ui/---/releases/tag/new-2.0.1)
+
+| 文件 | 说明 |
+|---|---|
+| [世界——与你同行的地方-new-2.0.1.mrpack](https://github.com/nanming2026-ui/---/releases/tag/new-2.0.1) | Modrinth 格式 |
+| [世界——与你同行的地方-new-2.0.1.zip](https://github.com/nanming2026-ui/---/releases/tag/new-2.0.1) | 同内容的普通压缩包 |
+| [汉化包](https://github.com/nanming2026-ui/---/releases/tag/%E6%B1%89%E5%8C%96) | 修复了部分不完全的汉化 |
+
+- **群峦式矿脉**（数据包 `ore_tfc_style`）：格雷 40 条矿脉统一 `cluster_size ×1.3`、`weight ×1.3`；`config/gtceu.yaml` 的 `oreVeinGridSize` 由 3 改成 2（网格越小矿脉越密）。
+- **模组对账**：EntityCulling 1.12.3、ModernFix 5.28.0、Lithium 0.15.4 进索引，RenderPulse 3.1.4 作为本地模组随包带；索引 273 条 + 本地 25 个 = 实例 298 个。
+
+---
+
+## [new-2.0.0：KubeJS 频率并网 + 一批新模组](https://github.com/nanming2026-ui/---/releases/tag/new-2.0.0)
+
+| 文件 | 说明 |
+|---|---|
+| [世界——与你同行的地方-new-2.0.0.mrpack](https://github.com/nanming2026-ui/---/releases/tag/new-2.0.0) | Modrinth 格式 |
+| [世界——与你同行的地方-new-2.0.0.zip](https://github.com/nanming2026-ui/---/releases/tag/new-2.0.0) | 同内容的普通压缩包 |
+| [汉化包](https://github.com/nanming2026-ui/---/releases/tag/%E6%B1%89%E5%8C%96) | 修复了部分不完全的汉化 |
+
+- **KubeJS 电网频率与并网判定**（`kubejs/server_scripts/gt_grid_frequency.js`）：Create 动力源的频率 = |转速| × 3.125 Hz；格雷的发电机/涡轮统一按 50 Hz；16 格内两台发电机的频率差 ≤ 1 Hz 正常、1–3 Hz 打滑（效率减半）、> 3 Hz 断开应力；潜行 + 空手右键查看频率。
+- 格雷 7.0.2 的 KubeJS 集成已从 GT jar 中移除（`kubejs.plugins.txt`，它按 7.1 的组件 API 编译，在 7.2 上会让世界加载失败）；另有兼容补丁 `gthardcore_kjscompat-1.0.jar`。
+- **新模组**：KubeJS 2101.7.2-build.381、Custom Machinery 0.10.80、Custom Machinery Create 1.2.7、Grid Engineering 1.3.3.1、TransFE 1.2.0、Power Grid 0.6.0.1、TFMG 1.2.0、Create: Dual Gauge Track 2.0.0 等。
 
 ---
 
