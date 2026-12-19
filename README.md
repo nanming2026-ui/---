@@ -1,10 +1,30 @@
 # 世界——与你同行的地方
 
-**内测版（`new-*`）不在本公开仓库发布**，只通过私有仓库分发；这里保留整合包的历史版本说明与汉化包。
+Minecraft 1.21.1 ｜ NeoForge 21.1.268 ｜ **296 个模组** ｜ **正式版 2.1.0**
 
-| 文件 | 说明 |
+## 当前正式版：2.1.0（2026-12-19，第一个正式版）
+
+[↓ 打开 Release v2.1.0](https://github.com/nanming2026-ui/shijie-tongxing-public/releases/tag/v2.1.0)
+
+| 文件（Release 附件） | 说明 |
 |---|---|
-| [汉化包](https://github.com/nanming2026-ui/---/releases/tag/%E6%B1%89%E5%8C%96) | 修复了部分不完全的汉化 |
+| `gt-hardcore-public-new-2.1.0.mrpack` | 公开版整合包，Modrinth 格式（推荐用 PCL2 / HMCL / Prism Launcher / Modrinth App 导入） |
+| `gt-hardcore-public-new-2.1.0.zip` | 同内容的普通压缩包（解压到 `versions/` 下使用） |
+| `gt-hardcore-lang-2.1.0.zip` | 语言包单独分发件（与包内同一份，已默认启用，一般不用手动装） |
+
+[汉化包](https://github.com/nanming2026-ui/shijie-tongxing-public/releases/tag/%E6%B1%89%E5%8C%96)
+
+**这一版改了什么**
+
+- **转正**：内测版转正为第一个正式版，版本号 2.1.0。
+- **电网脚本全部关闭**：Shift + 空手右键查频率、自动并网判定都不再触发；脚本仍随包携带，需要时可在 `kubejs/server_scripts/gt_grid_frequency.js` 里把开关改回 `true`。
+- 承接 2.0.5：玩家布娃娃关闭（生物与怪物保留）、死亡后由 Corpse 保留尸体与全部物品；2.0.4 起移除了独立的 Power Grid 电网模组。
+
+**怎么装**
+
+1. 安装 Java 21。
+2. 用启动器（PCL2 / HMCL / Prism / Modrinth App）导入 `.mrpack`；或把 `.zip` 解压到 `versions/` 下。
+3. 第一次进世界前给足内存（建议 8 GB 以上）；进世界需要几分钟，属正常现象。
 
 ---
 
