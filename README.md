@@ -1,24 +1,24 @@
 # 世界——与你同行的地方
 
-Minecraft 1.21.1 ｜ NeoForge 21.1.268 ｜ **296 个模组** ｜ **正式版 2.1.0**
+Minecraft 1.21.1 ｜ NeoForge 21.1.268 ｜ **295 个模组** ｜ **正式版 2.1.1**
 
-## 当前正式版：2.1.0（2026-12-19，第一个正式版）
+## 当前正式版：2.1.1（2026-12-19）
 
-[↓ 打开 Release v2.1.0](https://github.com/nanming2026-ui/shijie-tongxing-public/releases/tag/v2.1.0)
+[↓ 打开 Release v2.1.1](https://github.com/nanming2026-ui/shijie-tongxing-public/releases/tag/v2.1.1)
 
 | 文件（Release 附件） | 说明 |
 |---|---|
-| `gt-hardcore-public-new-2.1.0.mrpack` | 公开版整合包，Modrinth 格式（推荐用 PCL2 / HMCL / Prism Launcher / Modrinth App 导入） |
-| `gt-hardcore-public-new-2.1.0.zip` | 同内容的普通压缩包（解压到 `versions/` 下使用） |
-| `gt-hardcore-lang-2.1.0.zip` | 语言包单独分发件（与包内同一份，已默认启用，一般不用手动装） |
+| `gt-hardcore-public-new-2.1.1.mrpack` | 公开版整合包，Modrinth 格式（推荐用 PCL2 / HMCL / Prism Launcher / Modrinth App 导入） |
+| `gt-hardcore-public-new-2.1.1.zip` | 同内容的普通压缩包（解压到 `versions/` 下使用） |
+| `gt-hardcore-lang-2.1.1.zip` | 语言包单独分发件（与包内同一份，已默认启用，一般不用手动装） |
 
 [汉化包](https://github.com/nanming2026-ui/shijie-tongxing-public/releases/tag/%E6%B1%89%E5%8C%96)
 
 **这一版改了什么**
 
-- **转正**：内测版转正为第一个正式版，版本号 2.1.0。
-- **电网脚本全部关闭**：Shift + 空手右键查频率、自动并网判定都不再触发；脚本仍随包携带，需要时可在 `kubejs/server_scripts/gt_grid_frequency.js` 里把开关改回 `true`。
-- 承接 2.0.5：玩家布娃娃关闭（生物与怪物保留）、死亡后由 Corpse 保留尸体与全部物品；2.0.4 起移除了独立的 Power Grid 电网模组。
+- **修掉自动保存时的崩溃**：移除了 `fastasyncworldsave`（它把存档保存放到后台线程，与主线程冲突会抛 `ConcurrentModificationException`，PCL 会提示怀疑它导致游戏出错）。存档回到原版同步保存，功能不受影响。
+- 承接 2.1.0：电网脚本（自动并网判定、Shift+空手右键查频率）全部默认关闭，需要时可在 `kubejs/server_scripts/gt_grid_frequency.js` 里打开开关。
+- 承接 2.0.5 / 2.0.4：玩家布娃娃关闭（生物与怪物保留）、死亡后由 Corpse 保留尸体与全部物品、独立的 Power Grid 电网模组已移除。
 
 **怎么装**
 
